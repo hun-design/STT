@@ -129,7 +129,7 @@ class STT:
 
 # 사용 예시
 try:
-    stt = STT()
+    stt = STT(device="cpu", compute_type="float32")
     stt.listen()
 
     while stt.is_listening:

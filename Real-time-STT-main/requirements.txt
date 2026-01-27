@@ -11,5 +11,4 @@
 
 SpeechRecognition==3.10.1
 faster-whisper==1.0.1
-
 PyAudio~=0.2.14
